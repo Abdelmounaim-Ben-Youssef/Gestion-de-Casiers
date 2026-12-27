@@ -1,0 +1,52 @@
+# --- Visual Studio / MSBuild ---
+.vs/
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.cache
+*.tlog
+*.log
+*.pdb
+*.ilk
+*.obj
+*.nupkg
+project.lock.json
+TestResults/
+*.vsix
+
+# --- Paquets NuGet restaurés ---
+packages/
+*.nuget.props
+*.nuget.targets
+
+# --- Dossiers propres à la machine ---
+.freebuff/
+*.local.php
+*.local.json
+*.local.config
+
+# --- Clés, certificats et secrets (ne jamais publier) ---
+*.key
+*.pem
+*.pfx
+*.p12
+*.cer
+*.der
+*Api Key*.txt
+*Secret*.txt
+secrets/
+.env
+.env.*
+
+# --- Système ---
+Thumbs.db
+desktop.ini
+.DS_Store
